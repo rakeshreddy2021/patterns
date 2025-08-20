@@ -88,3 +88,25 @@ begin
 end
 end
 endmodule 
+
+/*module tb();
+integer i,j,k,n;
+
+initial
+begin
+n=1;
+for(i=1;i<=4;i=i+1)
+begin
+	for(j=3;j>=i;j=j-1)
+	begin
+		$write("      ");
+	end
+	for(k=1;k<=i;k=k+1)
+	begin
+	$write("%d",n);
+	n=n+1;
+	end
+	$write("\n");
+end
+end
+endmodule*/
