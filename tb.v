@@ -110,3 +110,23 @@ begin
 end
 end
 endmodule*/
+
+
+/*module tb();
+integer i;
+integer n1,n2,state,next;
+
+initial
+begin
+state=10;
+n1=0;
+n2=1;
+for(i=3;i<=state;i=i+1)begin
+next=n1+n2;
+$write("%d",next);
+n1=n2;
+n2=next;
+end
+
+end
+endmodule*/
